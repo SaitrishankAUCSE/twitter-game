@@ -1,0 +1,14 @@
+{
+  "name": "twitter-xp-game",
+  "version": "4.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node game.js",
+    "scraper": "node index.js"
+  },
+  "dependencies": {
+    "@the-convocation/twitter-scraper": "*",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5"
+  }
+}
